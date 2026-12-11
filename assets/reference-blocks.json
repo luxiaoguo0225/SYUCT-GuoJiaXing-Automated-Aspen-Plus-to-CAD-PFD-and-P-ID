@@ -1,0 +1,2611 @@
+{
+  "PUMP": {
+    "label": "离心泵（侧向排出）",
+    "cad_block": "REF_PUMP",
+    "actual_bounds": [
+      -10.628258821870247,
+      -13.285309010608898,
+      13.4783999999986,
+      13.738636799997721
+    ],
+    "entity_types": [
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -10.628236799999996,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          13.478399999998608,
+          10.628236799999996,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "FC2",
+      "FC3",
+      "FC4",
+      "FC5",
+      "FC6",
+      "FC7",
+      "FC8"
+    ]
+  },
+  "COMPRESSOR": {
+    "label": "离心式压缩机",
+    "cad_block": "REF_COMPRESSOR",
+    "actual_bounds": [
+      -11.306397741664398,
+      -12.854290068935597,
+      11.306397741664341,
+      12.85429006893537
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -11.306397741664362,
+          12.854290068935551,
+          0,
+          1
+        ]
+      ],
+      "out": [
+        [
+          11.306397741664362,
+          7.920100602130097,
+          0,
+          1
+        ]
+      ]
+    },
+    "handles": [
+      "10E1",
+      "10E2",
+      "10E3",
+      "10E4"
+    ]
+  },
+  "MIXER": {
+    "label": "实体混合机",
+    "cad_block": "REF_MIXER",
+    "actual_bounds": [
+      -13.999999999999545,
+      -4.968616632089834,
+      14.000000000000455,
+      4.968616632089834
+    ],
+    "entity_types": [
+      "LWPOLYLINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source_scale": 0.5087470980227476,
+    "source": "PFD",
+    "handles": [],
+    "ports": {
+      "in": [
+        [
+          -13.999999999999545,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          14.000000000000455,
+          0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "HEATER": {
+    "label": "加热器",
+    "cad_block": "REF_HEATER",
+    "actual_bounds": [
+      -15.945257915758276,
+      -15.945257915757566,
+      15.9452579157564,
+      15.945257915755292
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -11.0,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          11.0,
+          0.0,
+          1,
+          0
+        ]
+      ]
+    },
+    "utility_arrows": [
+      [
+        7.7780999999999985,
+        7.778099999999904,
+        -1,
+        -1
+      ],
+      [
+        -15.944500000000007,
+        -15.94449999999988,
+        -1,
+        -1
+      ]
+    ],
+    "handles": [
+      "FD6",
+      "FD7",
+      "FD8",
+      "FD9",
+      "FDA",
+      "FDB",
+      "FDC",
+      "FDD",
+      "FDE"
+    ]
+  },
+  "COOLER": {
+    "label": "冷却器或冷凝器",
+    "cad_block": "REF_COOLER",
+    "actual_bounds": [
+      -15.945257915756287,
+      -15.945257915758702,
+      15.945257915757395,
+      15.945257915756201
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -11.0,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          11.0,
+          0.0,
+          1,
+          0
+        ]
+      ]
+    },
+    "utility_arrows": [
+      [
+        -15.944500000000007,
+        15.94449999999988,
+        -1,
+        1
+      ],
+      [
+        7.7780999999999985,
+        -7.778099999999904,
+        -1,
+        1
+      ]
+    ],
+    "handles": [
+      "FCC",
+      "FCD",
+      "FCE",
+      "FCF",
+      "FD0",
+      "FD1",
+      "FD2",
+      "FD3",
+      "FD4"
+    ]
+  },
+  "HEATX": {
+    "label": "流股间换热（1）",
+    "cad_block": "REF_HEATX",
+    "actual_bounds": [
+      -11.0,
+      -11.0,
+      11.0,
+      11.0
+    ],
+    "entity_types": [
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -11.0,
+          0.0,
+          -1,
+          0
+        ],
+        [
+          0.0,
+          11.0,
+          0,
+          1
+        ]
+      ],
+      "out": [
+        [
+          11.000000000000032,
+          0.0,
+          1,
+          0
+        ],
+        [
+          0.0,
+          -11.0,
+          0,
+          -1
+        ]
+      ]
+    },
+    "thermal_duty_ports": {
+      "in": [
+        [
+          -11.0,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          11.000000000000032,
+          0.0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "FE8",
+      "FE9",
+      "FEA",
+      "FEB",
+      "FEC",
+      "FED",
+      "FEE"
+    ]
+  },
+  "HEATX_LEGEND": {
+    "label": "流股间换热（2）",
+    "cad_block": "REF_HEATX_LEGEND",
+    "actual_bounds": [
+      -11.0,
+      -11.0,
+      11.0,
+      11.0
+    ],
+    "entity_types": [
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -11.0,
+          0.0,
+          -1,
+          0
+        ],
+        [
+          7.7781000000000295,
+          7.778099999999904,
+          1,
+          1
+        ]
+      ],
+      "out": [
+        [
+          11.0,
+          0.0,
+          1,
+          0
+        ],
+        [
+          -7.7781000000000295,
+          -7.778099999999904,
+          -1,
+          -1
+        ]
+      ]
+    },
+    "handles": [
+      "112D",
+      "112E",
+      "112F",
+      "1130",
+      "1131",
+      "1132",
+      "1133"
+    ]
+  },
+  "HORIZONTAL_DRUM": {
+    "label": "卧式容器",
+    "cad_block": "REF_HORIZONTAL_DRUM",
+    "actual_bounds": [
+      -20.62499999999994,
+      -8.85805441802494,
+      20.624999999999996,
+      8.858054418024949
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "ELLIPSE",
+      "ELLIPSE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -20.62499999999994,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          20.624999999999996,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "FE0",
+      "FE1",
+      "FE2",
+      "FE3",
+      "FE4",
+      "FE5"
+    ]
+  },
+  "VERTICAL_DRUM": {
+    "label": "立式容器（通用外形）",
+    "cad_block": "REF_VERTICAL_DRUM",
+    "actual_bounds": [
+      -8.955508647493161,
+      -20.709613747326866,
+      8.955508647493048,
+      20.709613747326866
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "ELLIPSE",
+      "ELLIPSE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -8.955508647493154,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          0.0,
+          20.709613747326994,
+          0,
+          1
+        ],
+        [
+          0.0,
+          -20.709613747326994,
+          0,
+          -1
+        ]
+      ]
+    },
+    "handles": [
+      "FB7",
+      "FB8",
+      "FB9",
+      "FBA"
+    ]
+  },
+  "FLASH": {
+    "label": "气液分离罐（带丝网）",
+    "cad_block": "REF_FLASH",
+    "actual_bounds": [
+      -8.955508647493161,
+      -20.709613747326866,
+      8.955508647493048,
+      20.709613747326866
+    ],
+    "entity_types": [
+      "HATCH",
+      "LINE",
+      "LINE",
+      "ELLIPSE",
+      "ELLIPSE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -8.955508647493154,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          0.0,
+          20.709613747326994,
+          0,
+          1
+        ],
+        [
+          0.0,
+          -20.709613747326994,
+          0,
+          -1
+        ]
+      ]
+    },
+    "handles": [
+      "FB6",
+      "FB7",
+      "FB8",
+      "FB9",
+      "FBA",
+      "FC0",
+      "FC1"
+    ]
+  },
+  "AGITATED": {
+    "label": "带夹套搅拌釜式反应器",
+    "cad_block": "REF_AGITATED",
+    "actual_bounds": [
+      -14.318669243675458,
+      -35.75432169799922,
+      14.318669243675458,
+      35.75432169799906
+    ],
+    "entity_types": [
+      "ELLIPSE",
+      "ELLIPSE",
+      "SPLINE",
+      "SPLINE",
+      "LWPOLYLINE",
+      "LWPOLYLINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "CIRCLE",
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "CIRCLE",
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "CIRCLE",
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "CIRCLE",
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "CIRCLE",
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "CIRCLE",
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "CIRCLE",
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          0,
+          35.75432169799906,
+          0,
+          1
+        ]
+      ],
+      "out": [
+        [
+          0,
+          -35.75432169799922,
+          0,
+          -1
+        ]
+      ]
+    },
+    "handles": [
+      "1020",
+      "1021",
+      "1022",
+      "1023",
+      "1024",
+      "1025",
+      "1026",
+      "1027",
+      "1028",
+      "1029",
+      "102A",
+      "102B",
+      "102C",
+      "102D",
+      "102E",
+      "102F",
+      "1030",
+      "1031",
+      "1032",
+      "1033",
+      "1034",
+      "1035",
+      "1039",
+      "1151",
+      "1152",
+      "1153",
+      "1154",
+      "1155",
+      "1156",
+      "1157",
+      "1158",
+      "1159",
+      "115A",
+      "115B",
+      "115C",
+      "115D",
+      "115E",
+      "115F",
+      "1160",
+      "1161",
+      "1162",
+      "1163",
+      "1164",
+      "1165",
+      "1166",
+      "1167",
+      "1168",
+      "1169",
+      "116A",
+      "116B",
+      "116C",
+      "116D",
+      "116E",
+      "116F",
+      "1170",
+      "1171",
+      "1172",
+      "1173",
+      "1174",
+      "1175",
+      "1176",
+      "1177",
+      "1178",
+      "1179",
+      "117A",
+      "117B",
+      "117C",
+      "117D",
+      "119C",
+      "119D"
+    ]
+  },
+  "PACKED_COLUMN": {
+    "label": "填料塔（原生完整图例）",
+    "cad_block": "REF_PACKED_COLUMN",
+    "actual_bounds": [
+      -5.850000000000051,
+      -25.22339623576098,
+      5.850000000000023,
+      25.22339623576081
+    ],
+    "entity_types": [
+      "ELLIPSE",
+      "ELLIPSE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "HATCH",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -5.8500000000000005,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          0.0,
+          25.22339999999996,
+          0,
+          1
+        ],
+        [
+          0.0,
+          -25.22340000000001,
+          0,
+          -1
+        ]
+      ]
+    },
+    "handles": [
+      "1059",
+      "105A",
+      "105B",
+      "105C",
+      "105D",
+      "105E",
+      "105F",
+      "1060",
+      "1061",
+      "1062",
+      "1063",
+      "1064",
+      "1065",
+      "1066",
+      "1067",
+      "1068",
+      "1089",
+      "108A",
+      "108B"
+    ]
+  },
+  "TRAY_COLUMN": {
+    "label": "板式塔",
+    "cad_block": "REF_TRAY_COLUMN",
+    "actual_bounds": [
+      -3.5919208818454536,
+      -25.000000000000167,
+      3.5919208818454536,
+      25.000000000000167
+    ],
+    "entity_types": [
+      "ELLIPSE",
+      "ELLIPSE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source_scale": 0.40499825372828674,
+    "source": "PFD",
+    "handles": [],
+    "ports": {
+      "in": [
+        [
+          -3.5919208818454536,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          0,
+          25.000000000000167,
+          0,
+          1
+        ],
+        [
+          0,
+          -25.000000000000167,
+          0,
+          -1
+        ]
+      ]
+    }
+  },
+  "MEMBRANE_ASSEMBLY": {
+    "label": "膜分离器",
+    "cad_block": "REF_MEMBRANE_ASSEMBLY",
+    "actual_bounds": [
+      -15.499999999999982,
+      -6.241610738290547,
+      15.499999999999982,
+      6.241610738290547
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "ELLIPSE",
+      "ELLIPSE"
+    ],
+    "source_scale": 0.7705692269450394,
+    "source": "PFD",
+    "handles": [],
+    "ports": {
+      "in": [
+        [
+          -15.499999999999982,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          15.499999999999982,
+          0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "OFFPAGE": {
+    "label": "同工段接续箭头",
+    "cad_block": "REF_OFFPAGE",
+    "actual_bounds": [
+      -6.5,
+      -3.0,
+      6.5,
+      3.0
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -6.5,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          6.5,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "F8E",
+      "F8F",
+      "F90",
+      "F91",
+      "F92"
+    ]
+  },
+  "OFFPAGE_CROSS": {
+    "label": "跨工段接续箭头",
+    "cad_block": "REF_OFFPAGE_CROSS",
+    "actual_bounds": [
+      -14.620000000000005,
+      -2.0399999999999636,
+      14.61999999999999,
+      2.0400000000000773
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -14.620000000000005,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          14.61999999999999,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "F89",
+      "F8A",
+      "F8B",
+      "F8C",
+      "F8D"
+    ]
+  },
+  "FLOW_ARROW": {
+    "label": "统一流向箭头（换热器图例）",
+    "cad_block": "REF_FLOW_ARROW",
+    "actual_bounds": [
+      -6.999999999999986,
+      -1.5,
+      0.0,
+      1.5
+    ],
+    "entity_types": [
+      "LWPOLYLINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -6.999999999999986,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          0.0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "11B0"
+    ]
+  },
+  "CONTROL_VALVE": {
+    "label": "气动调节阀",
+    "cad_block": "REF_CONTROL_VALVE",
+    "actual_bounds": [
+      -4.0,
+      -2.000000000001819,
+      4.0,
+      7.333333333332121
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "ARC"
+    ],
+    "source_scale": 1.3333333333333333,
+    "source": "PID",
+    "handles": [],
+    "ports": {
+      "in": [
+        [
+          -4.0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          4.0,
+          0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "ISOLATION_VALVE": {
+    "label": "截止阀",
+    "cad_block": "REF_ISOLATION_VALVE",
+    "actual_bounds": [
+      -2.7565530744514035,
+      -4.7744899787094255,
+      2.7565530744514035,
+      4.7744899787094255
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -2.7565530744514035,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          2.7565530744514035,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "1007",
+      "1008",
+      "1009",
+      "100A"
+    ]
+  },
+  "FLOW_ELEMENT": {
+    "label": "管上流量检测元件",
+    "cad_block": "REF_FLOW_ELEMENT",
+    "actual_bounds": [
+      -2.5,
+      -2.5,
+      2.5,
+      2.5
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source_scale": 1.6666666666666667,
+    "source": "PID",
+    "handles": [],
+    "ports": {
+      "in": [
+        [
+          -2.5,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          2.5,
+          0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "FIELD": {
+    "label": "现场变送器圆",
+    "cad_block": "REF_FIELD",
+    "actual_bounds": [
+      -4.0,
+      -4.0,
+      4.0,
+      4.0
+    ],
+    "entity_types": [
+      "CIRCLE"
+    ],
+    "source_scale": 0.8,
+    "source": "PID",
+    "handles": [],
+    "ports": {
+      "in": [
+        [
+          -4.0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          4.0,
+          0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "CONTROLLER": {
+    "label": "共享控制功能框",
+    "cad_block": "REF_CONTROLLER",
+    "actual_bounds": [
+      -4.0,
+      -4.0,
+      4.0,
+      4.0
+    ],
+    "entity_types": [
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source_scale": 0.8,
+    "source": "PID",
+    "handles": [],
+    "ports": {
+      "in": [
+        [
+          -4.0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          4.0,
+          0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "PUMP_UP": {
+    "label": "离心泵（向上排出）",
+    "cad_block": "REF_PUMP_UP",
+    "actual_bounds": [
+      -10.62825882187036,
+      -13.285309010608898,
+      13.738636799997636,
+      13.478399999997691
+    ],
+    "entity_types": [
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -10.628236799999996,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          10.628236799999996,
+          13.47839999999781,
+          0,
+          1
+        ]
+      ]
+    },
+    "handles": [
+      "113C",
+      "113D",
+      "113E",
+      "113F",
+      "1140",
+      "1141",
+      "1142"
+    ]
+  },
+  "PUMP_CANNED": {
+    "label": "屏蔽泵",
+    "cad_block": "REF_PUMP_CANNED",
+    "actual_bounds": [
+      -7.5021398697093105,
+      -6.482073098311957,
+      7.497860130290633,
+      20.138946638923017
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -7.5021398697093105,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          7.497860130290633,
+          0.0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "104A",
+      "104B",
+      "104C",
+      "104D",
+      "104E",
+      "104F"
+    ]
+  },
+  "PUMP_VERTICAL": {
+    "label": "立式离心泵",
+    "cad_block": "REF_PUMP_VERTICAL",
+    "actual_bounds": [
+      -3.600148951136134,
+      -19.228844959507114,
+      3.1498510488642855,
+      22.087557298131877
+    ],
+    "entity_types": [
+      "LINE",
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -3.6000000000000227,
+          9.159999999999854,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          0.0,
+          -19.230000000000018,
+          0,
+          -1
+        ]
+      ]
+    },
+    "handles": [
+      "11FB",
+      "11FC",
+      "11FF",
+      "11FE",
+      "1201",
+      "1202",
+      "1203",
+      "1204",
+      "1209",
+      "120A",
+      "120B"
+    ]
+  },
+  "LIQUID_TURBINE": {
+    "label": "液体透平泵",
+    "cad_block": "REF_LIQUID_TURBINE",
+    "actual_bounds": [
+      -11.116823644000704,
+      -13.72813390767692,
+      11.11682364400076,
+      10.0
+    ],
+    "entity_types": [
+      "CIRCLE",
+      "CIRCLE",
+      "ARC",
+      "ARC",
+      "ARC",
+      "ARC",
+      "ARC",
+      "ARC",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -10.000342215656417,
+          -0.001818993476945252,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          9.999657784343583,
+          -0.001818993476945252,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "10BF",
+      "10C0",
+      "10C1",
+      "1128",
+      "1129",
+      "112A"
+    ]
+  },
+  "GAS_TURBINE": {
+    "label": "气体透平机",
+    "cad_block": "REF_GAS_TURBINE",
+    "actual_bounds": [
+      -11.375543799206753,
+      -9.955046345106666,
+      11.369469847862916,
+      9.963347744740076
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          11.369469847862899,
+          9.963347744740195,
+          0,
+          1
+        ]
+      ],
+      "out": [
+        [
+          -11.375543799206762,
+          5.000307821504809,
+          0,
+          1
+        ]
+      ]
+    },
+    "handles": [
+      "10B5",
+      "10B6",
+      "10B7",
+      "10B8"
+    ]
+  },
+  "COMPRESSOR_2STAGE": {
+    "label": "2级压缩机组",
+    "cad_block": "REF_COMPRESSOR_2STAGE",
+    "actual_bounds": [
+      -18.70991448246582,
+      -8.883810795038698,
+      18.70991448246582,
+      18.64058691299374
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -18.70991448246579,
+          8.875649999999974,
+          0,
+          1
+        ]
+      ],
+      "out": [
+        [
+          18.70991448246582,
+          5.466919602737289,
+          0,
+          1
+        ]
+      ]
+    },
+    "handles": [
+      "10CE",
+      "10CF",
+      "10D0",
+      "10D1",
+      "10D2",
+      "10D3",
+      "10D4",
+      "10D5",
+      "10DE",
+      "10D6",
+      "10D7",
+      "10D8",
+      "10D9",
+      "10DF",
+      "10DA",
+      "10DB",
+      "10DC",
+      "10DD"
+    ]
+  },
+  "COMPRESSOR_3STAGE": {
+    "label": "3级压缩机组",
+    "cad_block": "REF_COMPRESSOR_3STAGE",
+    "actual_bounds": [
+      -29.609488419704917,
+      -8.883810795038698,
+      29.609488419704803,
+      18.640586912995786
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -29.60948841970488,
+          8.875649999999974,
+          0,
+          1
+        ]
+      ],
+      "out": [
+        [
+          29.60948841970485,
+          5.466919602738244,
+          0,
+          1
+        ]
+      ]
+    },
+    "handles": [
+      "10CE",
+      "10CF",
+      "10D0",
+      "10D1",
+      "10D2",
+      "10D3",
+      "10D4",
+      "10D5",
+      "10DE",
+      "10D6",
+      "10D7",
+      "10D8",
+      "10D9",
+      "10DF",
+      "10DA",
+      "10DB",
+      "10DC",
+      "10DD",
+      "119E",
+      "119F",
+      "11A0",
+      "11A1",
+      "11A8",
+      "11A9",
+      "11AA",
+      "11AB",
+      "11AC",
+      "10C7",
+      "10C8",
+      "10C9",
+      "10CA",
+      "10CB",
+      "10CC"
+    ]
+  },
+  "UTILITY_HX": {
+    "label": "公用工程换热器",
+    "cad_block": "REF_UTILITY_HX",
+    "actual_bounds": [
+      -5.433101356567306,
+      -20.100415762152103,
+      5.43057157399079,
+      20.10331210137938
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "ELLIPSE",
+      "ELLIPSE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          0,
+          20.10331210137938,
+          0,
+          1
+        ]
+      ],
+      "out": [
+        [
+          0,
+          -20.100415762152103,
+          0,
+          -1
+        ]
+      ]
+    },
+    "handles": [
+      "1069",
+      "106A",
+      "106B",
+      "106C",
+      "106D",
+      "106E",
+      "106F",
+      "1070",
+      "1079",
+      "107A",
+      "107B"
+    ]
+  },
+  "STEAM_DRUM": {
+    "label": "汽包",
+    "cad_block": "REF_STEAM_DRUM",
+    "actual_bounds": [
+      -20.624999999999996,
+      -8.85805441802404,
+      20.624999999999996,
+      8.85805441802404
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "ELLIPSE",
+      "ELLIPSE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -20.624999999999996,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          20.624999999999996,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "107C",
+      "107D",
+      "107E",
+      "107F",
+      "1080",
+      "1081",
+      "1082",
+      "1083"
+    ]
+  },
+  "FIXED_ROOF_TANK": {
+    "label": "拱形固定储罐",
+    "cad_block": "REF_FIXED_ROOF_TANK",
+    "actual_bounds": [
+      -13.095882489452379,
+      -18.846432062583517,
+      13.095882489452379,
+      18.846432062583467
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "ELLIPSE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -13.095882489452379,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          13.095882489452379,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "FFA",
+      "FFB",
+      "FFC",
+      "FFD"
+    ]
+  },
+  "FLOATING_ROOF_TANK": {
+    "label": "内浮顶式储罐",
+    "cad_block": "REF_FLOATING_ROOF_TANK",
+    "actual_bounds": [
+      -13.095882489452379,
+      -18.846432062583517,
+      13.095882489452379,
+      18.846432062583467
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "ELLIPSE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -13.095882489452379,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          13.095882489452379,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "111C",
+      "111D",
+      "111E",
+      "111F",
+      "1125",
+      "1126",
+      "1127"
+    ]
+  },
+  "HEATED_TANK": {
+    "label": "加热罐",
+    "cad_block": "REF_HEATED_TANK",
+    "actual_bounds": [
+      -22.175089176511392,
+      -20.56610476129117,
+      22.17508917651128,
+      20.566104761291072
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "ELLIPSE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -22.175089176511392,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          22.17508917651128,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "1211",
+      "1212",
+      "1213",
+      "1214",
+      "1215",
+      "1216",
+      "1217",
+      "1218",
+      "1219",
+      "121A",
+      "121B"
+    ]
+  },
+  "TUBULAR": {
+    "label": "列管式反应器",
+    "cad_block": "REF_TUBULAR",
+    "actual_bounds": [
+      -13.32000000000005,
+      -36.51146511392171,
+      13.32,
+      36.51146511392171
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "ELLIPSE",
+      "ELLIPSE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          0,
+          36.51146511392171,
+          0,
+          1
+        ]
+      ],
+      "out": [
+        [
+          0,
+          -36.51146511392171,
+          0,
+          -1
+        ]
+      ]
+    },
+    "handles": [
+      "1012",
+      "1013",
+      "1014",
+      "1015",
+      "1016",
+      "1017",
+      "1018",
+      "1019",
+      "101A",
+      "101B",
+      "101C",
+      "101D",
+      "101E",
+      "101F"
+    ]
+  },
+  "DIVIDING_WALL": {
+    "label": "仅液相传输萃取隔壁精馏塔",
+    "cad_block": "REF_DIVIDING_WALL",
+    "actual_bounds": [
+      -7.178238513617828,
+      -41.4773263260048,
+      7.1782385136201015,
+      43.11934834180306
+    ],
+    "entity_types": [
+      "ELLIPSE",
+      "ELLIPSE",
+      "HATCH",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          0,
+          43.11934834180306,
+          0,
+          1
+        ]
+      ],
+      "out": [
+        [
+          0,
+          -41.4773263260048,
+          0,
+          -1
+        ]
+      ]
+    },
+    "handles": [
+      "10EE",
+      "10EF",
+      "10F0",
+      "10F1",
+      "10F2",
+      "10F3",
+      "10F4",
+      "10F5",
+      "10F6",
+      "10F7",
+      "10F8",
+      "10F9",
+      "10FA",
+      "10FB",
+      "10FC",
+      "10FD",
+      "10FE",
+      "10FF",
+      "1100",
+      "1101",
+      "1102",
+      "1103",
+      "1104",
+      "1105",
+      "1106",
+      "1107",
+      "1108",
+      "1109",
+      "110A",
+      "110B",
+      "110C",
+      "110D",
+      "110E"
+    ]
+  },
+  "STATIC_MIXER": {
+    "label": "静态混合器",
+    "cad_block": "REF_STATIC_MIXER",
+    "actual_bounds": [
+      -22.748132034845327,
+      -8.748858051653315,
+      22.751867965154673,
+      8.751141948346685
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -22.748132034845327,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          22.751867965154673,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "109C",
+      "109D",
+      "109E",
+      "109F",
+      "10A0",
+      "10A1",
+      "10A2",
+      "10A3",
+      "10A4",
+      "10A5",
+      "10A6",
+      "10A7",
+      "10A8",
+      "10A9",
+      "10AA",
+      "10AB",
+      "10AC",
+      "10AD",
+      "10AE",
+      "1138",
+      "1139",
+      "113A"
+    ]
+  },
+  "PLANT_BOUNDARY": {
+    "label": "厂界接续标志",
+    "cad_block": "REF_PLANT_BOUNDARY",
+    "actual_bounds": [
+      -7.0,
+      -7.0006328657028805,
+      7.000000000000001,
+      7.000632865702883
+    ],
+    "entity_types": [
+      "HATCH",
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -7.0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          7.000000000000001,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "FAB",
+      "FAC",
+      "FAD",
+      "FAE",
+      "FAF",
+      "FB0",
+      "FB1",
+      "FB2",
+      "FB3"
+    ]
+  },
+  "MESH": {
+    "label": "丝网",
+    "cad_block": "REF_MESH",
+    "actual_bounds": [
+      -10.0,
+      -4.0,
+      10.0,
+      4.0
+    ],
+    "entity_types": [
+      "HATCH"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -10.0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          10.0,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "F7F"
+    ]
+  },
+  "PRESSURE_REDUCING_VALVE": {
+    "label": "减压阀",
+    "cad_block": "REF_PRESSURE_REDUCING_VALVE",
+    "actual_bounds": [
+      -5.999999999999972,
+      -3.0,
+      5.999999999999943,
+      3.0
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "用户确认的本次 CAD 通用图例",
+    "ports": {
+      "in": [
+        [
+          -5.999999999999972,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          5.999999999999943,
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "handles": [
+      "F97",
+      "F98",
+      "F99",
+      "F9A",
+      "F9B",
+      "F9C"
+    ]
+  },
+  "PID_GATE_VALVE": {
+    "label": "闸阀",
+    "cad_block": "REF_PID_GATE_VALVE",
+    "actual_bounds": [
+      -3.0,
+      -1.5,
+      3.0,
+      1.5
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "去标识通用 P&ID 图例",
+    "ports": {
+      "in": [
+        [
+          -3.0,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          3.0,
+          0.0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "PID_BALL_VALVE": {
+    "label": "球阀",
+    "cad_block": "REF_PID_BALL_VALVE",
+    "actual_bounds": [
+      -3.0,
+      -1.5,
+      3.0,
+      1.5
+    ],
+    "entity_types": [
+      "CIRCLE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "去标识通用 P&ID 图例",
+    "ports": {
+      "in": [
+        [
+          -3.0,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          3.0,
+          0.0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "PID_GLOBE_VALVE": {
+    "label": "截止阀",
+    "cad_block": "REF_PID_GLOBE_VALVE",
+    "actual_bounds": [
+      -3.0,
+      -1.5,
+      3.0,
+      1.5
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "去标识通用 P&ID 图例",
+    "ports": {
+      "in": [
+        [
+          -3.0,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          3.0,
+          0.0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "PID_CHECK_VALVE": {
+    "label": "止回阀",
+    "cad_block": "REF_PID_CHECK_VALVE",
+    "actual_bounds": [
+      -3.0,
+      -1.5,
+      3.0,
+      1.5
+    ],
+    "entity_types": [
+      "LWPOLYLINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "去标识通用 P&ID 图例",
+    "ports": {
+      "in": [
+        [
+          -3.0,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          3.0,
+          0.0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "PID_STEAM_TRAP": {
+    "label": "疏水阀",
+    "cad_block": "REF_PID_STEAM_TRAP",
+    "actual_bounds": [
+      -2.88,
+      -2.880087,
+      2.88,
+      2.88
+    ],
+    "entity_types": [
+      "HATCH",
+      "CIRCLE"
+    ],
+    "source": "去标识通用 P&ID 图例",
+    "ports": {
+      "in": [
+        [
+          -2.88,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          2.88,
+          0.0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "PID_Y_STRAINER": {
+    "label": "Y 型过滤器",
+    "cad_block": "REF_PID_Y_STRAINER",
+    "actual_bounds": [
+      -3.0,
+      -2.12132,
+      3.0,
+      1.05
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "去标识通用 P&ID 图例",
+    "ports": {
+      "in": [
+        [
+          -3.0,
+          0.0,
+          -1,
+          0
+        ]
+      ],
+      "out": [
+        [
+          3.0,
+          0.0,
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "PID_FIXED_TUBESHEET_HX": {
+    "label": "固定管板式换热器",
+    "cad_block": "REF_PID_FIXED_TUBESHEET_HX",
+    "actual_bounds": [
+      -17.605105,
+      -7.734168,
+      17.605105,
+      7.734168
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "ELLIPSE",
+      "ELLIPSE"
+    ],
+    "source": "去标识通用 P&ID 图例",
+    "ports": {
+      "in": [
+        [
+          -17.605105,
+          -0.0,
+          -1,
+          0
+        ],
+        [
+          7.58218,
+          -7.734168,
+          0,
+          -1
+        ]
+      ],
+      "out": [
+        [
+          17.605105,
+          0.0,
+          1,
+          0
+        ],
+        [
+          -7.58218,
+          7.734168,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "PID_KETTLE_HX": {
+    "label": "釜式换热器",
+    "cad_block": "REF_PID_KETTLE_HX",
+    "actual_bounds": [
+      -22.441281,
+      -8.56631,
+      23.078776,
+      8.684098
+    ],
+    "entity_types": [
+      "LINE",
+      "ELLIPSE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "ELLIPSE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "ELLIPSE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "去标识通用 P&ID 图例",
+    "ports": {
+      "in": [
+        [
+          -11.015696,
+          -8.56631,
+          0,
+          -1
+        ],
+        [
+          -17.331574,
+          3.702521,
+          0,
+          1
+        ]
+      ],
+      "out": [
+        [
+          17.195678,
+          8.684098,
+          0,
+          1
+        ],
+        [
+          17.195678,
+          -8.56631,
+          0,
+          -1
+        ],
+        [
+          -17.331574,
+          -8.56631,
+          0,
+          -1
+        ]
+      ]
+    }
+  },
+  "PID_PIPE_PROTECTION": {
+    "label": "管线防护斜线标记",
+    "cad_block": "REF_PID_PIPE_PROTECTION",
+    "actual_bounds": [
+      -10.0,
+      -1.5,
+      10.0,
+      1.5
+    ],
+    "entity_types": [
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE",
+      "LINE"
+    ],
+    "source": "去标识通用 P&ID 图例",
+    "ports": {
+      "in": [],
+      "out": []
+    }
+  }
+}

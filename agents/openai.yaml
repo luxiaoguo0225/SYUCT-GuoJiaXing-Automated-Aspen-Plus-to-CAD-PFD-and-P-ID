@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aspen CAD 工艺流程图与管仪图"
+  short_description: "接入本地 Aspen Plus 读取工程并生成可编辑 PFD 和 P&ID"
+  default_prompt: "通过本地 Aspen Plus 只读回读指定文件，分析设备、流股和工段，生成可编辑 PFD 与概念 P&ID。"

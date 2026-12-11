@@ -1,0 +1,379 @@
+{
+  "pfd": {
+    "roles": {
+      "FRAME": "14-图框与标题栏",
+      "TITLE": "02-标题栏文本",
+      "PIPE": "01-主物流线-粗实线",
+      "EQUIP": "03-设备外轮廓线-细实线",
+      "REF_INTERNAL": "04-设备内部件-细实线",
+      "ARROW": "06-箭头",
+      "ANNOTATION": "10-文本",
+      "OFFPAGE": "07-流股接续标志",
+      "STREAM_INFO": "13-物流表及物流信息标识",
+      "STREAM_LABEL": "10-文本",
+      "STREAM_MARK": "09-流股代号",
+      "EQUIP_TAG_RULE": "12-设备位号线",
+      "PIPE_SECONDARY": "05-次物流线-中粗线",
+      "PIPE_AUXILIARY": "05-次物流线-中粗线",
+      "PLANT_BOUNDARY": "08-进出物流标志",
+      "VALVE": "11-阀门与管件",
+      "PIPE_SALT": "05-熔融盐",
+      "PIPE_HOT": "05-次物流线-中粗线",
+      "PIPE_COLD": "05-次物流线-中粗线",
+      "PIPE_GAS_UTILITY": "05-次物流线-中粗线",
+      "PIPE_FIRE": "05-次物流线-中粗线"
+    },
+    "layers": {
+      "14-图框与标题栏": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "02-标题栏文本": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 13,
+        "plot": 1
+      },
+      "01-主物流线-粗实线": {
+        "color": 6,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 80,
+        "plot": 1
+      },
+      "03-设备外轮廓线-细实线": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "04-设备内部件-细实线": {
+        "color": 150,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "06-箭头": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "10-文本": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 13,
+        "plot": 1
+      },
+      "07-流股接续标志": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "13-物流表及物流信息标识": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 13,
+        "plot": 1
+      },
+      "09-流股代号": {
+        "color": 40,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "12-设备位号线": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 80,
+        "plot": 1
+      },
+      "05-次物流线-中粗线": {
+        "color": 40,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 40,
+        "plot": 1
+      },
+      "08-进出物流标志": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": -3,
+        "plot": 1
+      },
+      "11-阀门与管件": {
+        "color": 3,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "05-熔融盐": {
+        "color": 1,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 40,
+        "plot": 1
+      }
+    },
+    "linetypes": {
+      "HIDDEN": {
+        "description": "Hidden __ __ __ __ __ __ __ __ __ __ __ __ __ __",
+        "pattern": [
+          9.524999999999999,
+          6.349999999999999,
+          -3.174999999999999
+        ]
+      },
+      "DASHED": {
+        "description": "Dashed __ __ __ __ __ __ __ __ __ __ __ __ __ _",
+        "pattern": [
+          19.05,
+          12.7,
+          -6.349999999999999
+        ]
+      },
+      "HIDDEN2": {
+        "description": "Hidden (.5x) _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _",
+        "pattern": [
+          4.762499999999999,
+          3.174999999999999,
+          -1.587499999999999
+        ]
+      }
+    },
+    "ltscale": 0.2
+  },
+  "pid": {
+    "roles": {
+      "FRAME": "18-图框与标题栏",
+      "TITLE": "02-标题栏文本",
+      "PIPE": "01-主物流线-粗实线",
+      "EQUIP": "07-设备外轮廓线-细实线",
+      "REF_INTERNAL": "08-设备内部件-细实线",
+      "ARROW": "16-箭头",
+      "ANNOTATION": "11-文本",
+      "OFFPAGE": "09-流股接续标志",
+      "STREAM_LABEL": "12-流股代号",
+      "EQUIP_TAG_RULE": "13-设备位号线",
+      "PLANT_BOUNDARY": "09-进出物流标志",
+      "VALVE": "15-阀门与管件",
+      "PIPE_SALT": "06-熔融盐",
+      "PIPE_SECONDARY": "04-次要物流线-中粗线",
+      "PIPE_AUXILIARY": "03-辅助物流线-中粗线",
+      "CONTROL": "17-仪表",
+      "PROPOSED": "17-仪表",
+      "SIGNAL": "14-信号线",
+      "PIPE_HOT": "05-热公用工程",
+      "PIPE_COLD": "05-冷公用工程",
+      "PIPE_GAS_UTILITY": "10-公用工程-氮气或空气与回管",
+      "PIPE_FIRE": "10-公用工程-消防泡沫",
+      "GROUND": "19-防静电接地"
+    },
+    "layers": {
+      "18-图框与标题栏": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "02-标题栏文本": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 13,
+        "plot": 1
+      },
+      "01-主物流线-粗实线": {
+        "color": 6,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 80,
+        "plot": 1
+      },
+      "07-设备外轮廓线-细实线": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "08-设备内部件-细实线": {
+        "color": 150,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "15-阀门与管件": {
+        "color": 3,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "12-流股代号": {
+        "color": 40,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 13,
+        "plot": 1
+      },
+      "17-仪表": {
+        "color": 4,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "14-信号线": {
+        "color": 4,
+        "flags": 0,
+        "linetype": "HIDDEN",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "10-公用工程-氮气或空气与回管": {
+        "color": 2,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 40,
+        "plot": 1
+      },
+      "05-冷公用工程": {
+        "color": 3,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 40,
+        "plot": 1
+      },
+      "05-热公用工程": {
+        "color": 1,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 40,
+        "plot": 1
+      },
+      "03-辅助物流线-中粗线": {
+        "color": 30,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 40,
+        "plot": 1
+      },
+      "04-次要物流线-中粗线": {
+        "color": 231,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 40,
+        "plot": 1
+      },
+      "09-流股接续标志": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "16-箭头": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "11-文本": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 13,
+        "plot": 1
+      },
+      "10-公用工程-消防泡沫": {
+        "color": 3,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 40,
+        "plot": 1
+      },
+      "19-防静电接地": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 25,
+        "plot": 1
+      },
+      "13-设备位号线": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 80,
+        "plot": 1
+      },
+      "06-熔融盐": {
+        "color": 1,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": 40,
+        "plot": 1
+      },
+      "09-进出物流标志": {
+        "color": 7,
+        "flags": 0,
+        "linetype": "Continuous",
+        "lineweight": -3,
+        "plot": 1
+      }
+    },
+    "linetypes": {
+      "HIDDEN": {
+        "description": "Hidden __ __ __ __ __ __ __ __ __ __ __ __ __ __",
+        "pattern": [
+          9.524999999999999,
+          6.349999999999999,
+          -3.174999999999999
+        ]
+      },
+      "ACAD_ISO02W100": {
+        "description": "ISO dash __ __ __ __ __ __ __ __ __ __ __ __ __",
+        "pattern": [
+          11.0,
+          8.0,
+          -3.0
+        ]
+      },
+      "DASHED": {
+        "description": "Dashed __ __ __ __ __ __ __ __ __ __ __ __ __ _",
+        "pattern": [
+          19.05,
+          12.7,
+          -6.349999999999999
+        ]
+      },
+      "DASH": {
+        "description": "_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _",
+        "pattern": [
+          3.5,
+          2.5,
+          -1.0
+        ]
+      }
+    },
+    "ltscale": 1.0
+  }
+}
