@@ -85,7 +85,14 @@ def graphic_regions(graphic, positions):
         if members:
             named.append({'id':f'BKP-Z{len(named)+1:02}','name':label[1].strip(),'bounds':bounds,
                           'caption_origin':[a,b],'blocks':members,'index':len(named)})
+    from display_partitions import partition_regions, _caption
+    partitioned = partition_regions(graphic, positions)
+    if partitioned:
+        named = partitioned
+        for index, item in enumerate(named):
+            item.update(id=f'BKP-Z{index+1:02}', index=index)
     for region in named:
+        region['name'] = _caption(region['name'])
         region['containers'] = [other['id'] for other in named if region['bounds'] != other['bounds']
                                 and enclosed(region['bounds'],other['bounds'])]
     return named

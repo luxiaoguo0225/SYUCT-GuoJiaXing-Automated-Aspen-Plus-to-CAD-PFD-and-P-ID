@@ -29,6 +29,16 @@ python "$skillPath\scripts\read_saved_results.py" $modelPath --out 'D:\project\s
 - **保存结果**从原格式副本读取数值和单位。缺少保存数据的字段会保留待核状态。
 - **配套文件**支持 Aspen 模板、Aspen Properties 工程及文本报告和日志的对应读法。文件格式与读取入口见[文件类型对照](references/aspen-local-connection.md#按-aspen-文件实际类型选择入口)。
 
+## 逐设备仪表预审
+
+`inspect-aspen` 和 `inspect-bkp` 会生成 `逐设备仪表预审.csv` 与 `instrument-review.json`，列出各模型块的候选测点、流股、用途和待核条件。已有同一工程的保存结果时，可用以下命令补查进出口压力和换热器出口相态。
+
+```powershell
+python "$skillPath\scripts\aspen_cad.py" inspect-aspen $modelPath --saved-results 'D:\project\saved-results.json' --out 'D:\project\instrument-review'
+```
+
+预审按模型块统计。出图前按实物合并计算块、展开塔系附机，确认测量位置和控制权。重开图纸后可用 `scripts/sheet_audit.py` 核对设备覆盖、仪表文字、取点、信号和阀组执行器端点。接口及适用范围见[控制位点及回读方法](references/control-loops.md#逐设备复核与回读)。工程验证、报警定值和独立保护需另行审查。
+
 ## 出图与回查
 
 1. 核对设备职责和流股两端，确定工段、循环和跨页接口。

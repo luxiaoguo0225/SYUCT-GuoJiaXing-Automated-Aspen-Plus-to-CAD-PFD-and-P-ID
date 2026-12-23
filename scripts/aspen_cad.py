@@ -16,6 +16,7 @@ import sys
 from tempfile import TemporaryDirectory
 
 from controls import control_plan
+from instrument_review import bind_results, review_instruments, write_review
 from drawing import make_library
 from native_entities import inspect_native
 from process import interpret, read_backup, read_model
@@ -235,6 +236,9 @@ def write_report(path, model, loops, unresolved, sheets):
         hint = '，含回流边' if s.get('back_edge') else ''
         lines.append(f'| {sid} | {s["kind"]} | {src} | {dst} | {interface} | {connection_reason(s,model)}。'
                      f'{s["kind_source"]}{hint} {s["service"]} |')
+    lines += ['', '## 仪表预审', '',
+              '查看 [逐设备仪表预审](逐设备仪表预审.csv) 和 instrument-review.json。按模型块列候选测点与条件，'
+              '制图时另核设备合并、塔系附机展开和实际控制权。以下仅列回路计划。']
     lines += ['', '## 控制回路', '', '| 编号 | 回路 | 测点 | 操纵线 | 目标和依据 | 状态 | 信号 / 失效位 |',
               '|---|---|---|---|---|---|---|']
     drawn = {entry for sheet in sheets for entry in sheet['drawn_loops']}
@@ -309,6 +313,8 @@ def main():
     model_inspect.add_argument('model', type=Path)
     model_inspect.add_argument('--out', type=Path, required=True)
     model_inspect.add_argument('--review', type=Path)
+    for inspector in (bkp_inspect, model_inspect):
+        inspector.add_argument('--saved-results', type=Path, help='同一源文件的保存结果 JSON，供仪表审查核压力与相态')
     cad_inspect = sub.add_parser('inspect-dwg', help='只读提取参考 DWG 的布局、图层、图块及标注')
     cad_inspect.add_argument('dwg',type=Path)
     cad_inspect.add_argument('--out',type=Path,required=True)
@@ -348,13 +354,22 @@ def main():
     topology = (read_model(args.model) if args.action == 'inspect-aspen'
                 else read_backup(args.bkp, args.native_com))
     model = interpret(topology, library, review)
+    snapshot = load(args.saved_results) if args.saved_results else None
+    if args.saved_results and snapshot is None:
+        raise ValueError('保存结果不能为空')
+    results = bind_results(model, snapshot)
     loops, missing = control_plan(model,review)
+    records = review_instruments(model,loops,results)
     loop_index = {}
     for loop in loops:
         area = loop['section']
         loop_index[area] = loop_index.get(area,0)+1
         loop['drawing_number'] = f'{area}{loop_index[area]:02}'
     save_json(args.out / 'process.json', model)
+    save_json(args.out / 'instrument-review.json', {
+        'source_sha256': model['source']['sha256'], 'saved_streams': len(results),
+        'scope': '模型块候选审查，尚未确认实物、安装或控制性能', 'blocks': records})
+    write_review(args.out / '逐设备仪表预审.csv', records)
     save_json(args.out / 'control-plan.json', {'loops':loops,'review':missing})
     write_report(args.out/'流程判读与审阅.md',model,loops,missing,[])
     print(f'{len(model["blocks"])} blocks, {len(model["streams"])} streams, {len(model["sections"])} sections')

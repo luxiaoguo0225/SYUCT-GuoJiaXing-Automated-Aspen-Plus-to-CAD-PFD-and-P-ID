@@ -1,6 +1,7 @@
 """Prepare traceable control loop proposals and check reviewed loop bindings."""
 
 from process import material, require_keys
+from instrument_review import pump_at_end
 
 
 FUNCTIONS = {'F': '流量', 'P': '压力', 'T': '温度', 'L': '液位', 'A': '成分'}
@@ -15,9 +16,15 @@ def control_plan(model, review):
     for tag, block in blocks.items():
         outlets = [end['stream'] for end in block['out'] if material(streams[end['stream']])]
         flash_roles = block.get('flash_outlet_roles',{})
+        if block.get('symbol_conflict'):
+            missing.append(f'{tag}：设备符号依据尚有冲突，暂缓自动配回路。')
+            continue
         if block['type'] == 'FLASH2' and len(outlets) == 2 and set(flash_roles) != {'VAPOR','LIQUID'}:
             missing.append(f'{tag}：先用 Aspen 出口相态或项目资料确认气相、液相，再决定压力与液位操纵点。')
         if block['type'] == 'FLASH2' and len(outlets) == 2 and set(flash_roles) == {'VAPOR','LIQUID'}:
+            if set(flash_roles.values()) != set(outlets):
+                missing.append(f'{tag}：气液角色与实际物料出口不一致，暂缓配阀。')
+                continue
             for letter, sid, sense, objective, mechanism in [
                 ('P', flash_roles['VAPOR'], 'vapor_space', '维持罐内气相压力',
                  '测点在气相空间。压差和去向允许时，增加排气通常减小气相积累并降压'),
@@ -25,6 +32,9 @@ def control_plan(model, review):
                  '测点反映罐内液体库存。其他变量近似不变时，增加净排液通常使液位下降'),
             ]:
                 stream = streams[sid]
+                if letter == 'L' and pump_at_end(model, sid):
+                    missing.append(f'{tag} / {sid}：排液直达泵，暂缓自动配吸入阀。核实机型与泵出口操纵点后再指定回路。')
+                    continue
                 if (stream['boundary'] in {'UNCONNECTED','MULTI_ENDPOINT'} or
                         any(blocks[end['block']]['symbol'] in VALVES
                             for end in stream['to'])):
@@ -85,6 +95,8 @@ def control_plan(model, review):
             raise ValueError(f'{name} 的操纵流股无有效端点')
         if any(blocks[end['block']]['symbol'] in VALVES for end in stream['from'] + stream['to']):
             raise ValueError(f'{name} 的操纵流股相邻已有阀块，应核对并手动绑定该执行器')
+        if loop['variable'] == 'L' and pump_at_end(model, sid):
+            missing.append(f'{name} / {sid}：指定液控阀位于泵前，需复核吸入压力与可替代操纵点。')
         if area not in stream['interface'][0] + stream['interface'][1]:
             raise ValueError(f'{name} 跨图页，需定义跨页信号和执行器位置')
         loop['section'] = area
